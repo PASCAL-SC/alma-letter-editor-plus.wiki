@@ -1,6 +1,8 @@
 This page will contain a list of XML snippets collected by the Ex Libris community (In most cases, posted online)
 Remember that the XSL used in each snippet is letter-dependent due to not all XML is available to all letters. 
 
+A ChatGPT Model has also been created to help with letters here: https://chatgpt.com/g/g-6841acfe24b081918431d9fd494de367-pascal-alma-letters-assistant
+
 ## Preferred Name with Fallback to Default
 To display a user's preferred first name if available, otherwise default to their first name
 https://www.carli.illinois.edu/products-services/i-share/letters/preferrednames
@@ -108,3 +110,54 @@ https://el-una.org/wp-content/uploads/2021/05/ELUNA2021_AlmaLetters.pdf
 </xsl:if>
 ```
 https://www.orbiscascade.org/file_viewer.php?id=5321
+
+## Highlight Overdue Items
+To emphasize overdue items in a list:
+```
+<xsl:for-each select="notification_data/loans/loan">
+  <tr>
+    <td>
+      <xsl:value-of select="title"/>
+    </td>
+    <td>
+      <xsl:choose>
+        <xsl:when test="due_date &lt; current-date()">
+          <span style="color:red;"><xsl:value-of select="due_date"/> (Overdue)</span>
+        </xsl:when>
+        <xsl:otherwise>
+          <xsl:value-of select="due_date"/>
+        </xsl:otherwise>
+      </xsl:choose>
+    </td>
+  </tr>
+</xsl:for-each>
+```
+This loop iterates through loans and highlights overdue items in red.
+
+## Conditional Display Based on Loan Count
+To display a message when a user has more than 50 items checked out:
+```
+<xsl:if test="count(notification_data/loans/loan) &gt; 50">
+  <p><i>Note: You have a large number of items checked out. Please review your account for any overdue materials.</i></p>
+</xsl:if>
+```
+
+This checks the number of loans and displays a note if the count exceeds 50.
+
+## Conditional Display Based on Item's Material Type
+To display a specific message when the item's material type is, for example, 'DVD':
+```
+<xsl:if test="notification_data/item_data/material_type = 'DVD'">
+  <p><b>Note:</b> DVDs must be returned to the Media Services desk.</p>
+</xsl:if>
+```
+This snippet checks the material type of the item and displays a note accordingly.
+
+## Displaying Due Date in a Specific Format
+To present the due date in a 'Month Day, Year' format:
+```
+<xsl:variable name="dueDate" select="notification_data/item_loan/due_date"/>
+<xsl:value-of select="format-date(xs:date($dueDate), '[MNn] [D], [Y]')"/>
+```
+This formats the due date to a more readable form like 'January 15, 2025'.
+
