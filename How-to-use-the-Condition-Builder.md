@@ -21,7 +21,7 @@ The rest of the screen will gray out, and the builder will appear as a centered 
 
 * Click any condition type from the left sidebar.
 
-![Preview of Condition Builder Conditions](https://github.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/navBarCHighlight.png)
+![Preview of Condition Builder Conditions](https://github.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/conBuilderCH.png)
 
 The middle pane will populate with a code template.
 
