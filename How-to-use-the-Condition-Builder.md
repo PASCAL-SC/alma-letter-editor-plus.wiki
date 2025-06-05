@@ -5,7 +5,7 @@ The Condition Builder is a tool built into the Alma Letter Editor Plus that enab
 ## Opening the Condition Builder
 While editing a letter, you should see the condition builder button near the top middle of the screen.
 
-![Preview of Condition Builder Button](https://raw.githubusercontent.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/navBarCHighlight.png)
+![Preview of Condition Builder Button](https://github.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/navBarCHighlight.png)
 
 The rest of the screen will gray out, and the builder will appear as a centered panel.
 
@@ -21,15 +21,15 @@ The rest of the screen will gray out, and the builder will appear as a centered 
 
 * Click any condition type from the left sidebar.
 
-![Preview of Condition Builder Conditions](https://raw.githubusercontent.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/navBarCHighlight.png)
+![Preview of Condition Builder Conditions](https://github.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/navBarCHighlight.png)
 
 The middle pane will populate with a code template.
 
-![Preview of Condition Builder Conditions](https://raw.githubusercontent.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/conBuilderIfState.png)
+![Preview of Condition Builder Conditions](https://github.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/conBuilderIfState.png)
 
 Click the XML node button to choose a node path from the right-hand XML tree.
 
-![Preview of Condition Builder Conditions](https://raw.githubusercontent.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/conBuilderXMLBtn.png)
+![Preview of Condition Builder Conditions](https://github.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/conBuilderXMLBtn.png)
 
 Use the dropdown to pick an operator (=, !=, <, etc.). This is so you can compare selected text to the XML node you chose.
 Type a value into the text field to be the comparison text.
