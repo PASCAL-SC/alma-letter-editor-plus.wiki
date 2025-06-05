@@ -21,7 +21,7 @@ Welcome to the documentation for Alma Letter Editor Plus— a user script design
 
 🧰 Getting Started
 * You should see a bar near the top middle of the Alma page
-![Preview of Condition Builder](https://github.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/conBuilder.png)
+![Preview of Condition Builder](https://github.com/PASCAL-SC/alma-letter-editor-plus/blob/main/.github/assets/navBar.png)
 * The old editors are automatically replaced with Manaco (The same text editor used in Visual Studio).
 
 * Clicking "Update Preview" applies changes from the Monaco text boxes back to Alma.
